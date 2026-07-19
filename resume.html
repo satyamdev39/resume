@@ -1,0 +1,267 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resume - Your Name</title>
+  <style>
+    :root {
+      --primary: #2a6f97;
+      --secondary: #0e4d64;
+      --bg: #f6f8fb;
+      --text: #1f2937;
+      --muted: #555c66;
+      --card: #ffffff;
+      --border: #dfe3e8;
+    }
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    .wrapper {
+      max-width: 900px;
+      margin: 32px auto;
+      padding: 24px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      box-shadow: 0 14px 40px rgba(31, 41, 55, 0.08);
+      overflow: hidden;
+    }
+    header {
+      padding: 32px 32px 24px;
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 24px;
+      align-items: start;
+    }
+    .header-left h1 {
+      margin: 0;
+      font-size: clamp(2.4rem, 2.2vw, 3rem);
+      letter-spacing: -0.04em;
+    }
+    .header-left p.title {
+      margin: 12px 0 0;
+      color: var(--primary);
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.18em;
+      font-size: 0.9rem;
+    }
+    .contact-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: grid;
+      gap: 10px;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+    .contact-list li {
+      display: flex;
+      gap: 10px;
+      align-items: center;
+    }
+    .section {
+      padding: 24px 32px;
+      border-top: 1px solid var(--border);
+    }
+    .section + .section {
+      border-top: 1px solid var(--border);
+    }
+    .section h2 {
+      margin: 0 0 16px;
+      font-size: 1.15rem;
+      color: var(--secondary);
+      letter-spacing: 0.02em;
+    }
+    .section p,
+    .section ul {
+      margin: 0;
+    }
+    .summary p {
+      max-width: 84ch;
+    }
+    .skills-grid {
+      display: grid;
+      gap: 12px;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    }
+    .skill-item {
+      background: #eef5fb;
+      border-radius: 999px;
+      padding: 10px 14px;
+      font-size: 0.95rem;
+      color: var(--secondary);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .experience-item,
+    .education-item,
+    .project-item {
+      margin-bottom: 20px;
+    }
+    .experience-item:last-child,
+    .education-item:last-child,
+    .project-item:last-child {
+      margin-bottom: 0;
+    }
+    .role-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 10px;
+      align-items: baseline;
+    }
+    .role-header h3,
+    .education-item h3,
+    .project-item h3 {
+      margin: 0;
+      font-size: 1rem;
+    }
+    .role-header .timeframe,
+    .education-item .timeframe,
+    .project-item .timeframe {
+      color: var(--muted);
+      font-size: 0.95rem;
+      white-space: nowrap;
+    }
+    .company,
+    .education-item .institution,
+    .project-item .project-meta {
+      margin: 8px 0 0;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+    ul.bullets {
+      list-style: disc inside;
+      margin: 14px 0 0;
+      padding-left: 18px;
+      color: var(--text);
+    }
+    @media (max-width: 700px) {
+      header {
+        grid-template-columns: 1fr;
+      }
+      .role-header {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrapper">
+    <div class="card">
+      <header>
+        <div class="header-left">
+          <h1>Your Name</h1>
+          <p class="title">Full Stack Developer</p>
+        </div>
+        <div>
+          <ul class="contact-list">
+            <li><strong>Email:</strong> your.email@example.com</li>
+            <li><strong>Phone:</strong> (123) 456-7890</li>
+            <li><strong>Location:</strong> City, State</li>
+            <li><strong>Website:</strong> www.example.com</li>
+            <li><strong>LinkedIn:</strong> linkedin.com/in/yourname</li>
+          </ul>
+        </div>
+      </header>
+
+      <section class="section summary">
+        <h2>Professional Summary</h2>
+        <p>Results-driven web developer with 5+ years of experience building responsive, accessible, and user-friendly web applications. Skilled in modern HTML, CSS, JavaScript, and frameworks such as React and Vue. Strong collaborator with a focus on clean code, user-centered design, and measurable outcomes.</p>
+      </section>
+
+      <section class="section skills">
+        <h2>Core Skills</h2>
+        <div class="skills-grid">
+          <span class="skill-item">HTML5</span>
+          <span class="skill-item">CSS3</span>
+          <span class="skill-item">JavaScript</span>
+          <span class="skill-item">React</span>
+          <span class="skill-item">Node.js</span>
+          <span class="skill-item">Responsive Design</span>
+          <span class="skill-item">Git</span>
+          <span class="skill-item">Web Accessibility</span>
+        </div>
+      </section>
+
+      <section class="section experience">
+        <h2>Experience</h2>
+
+        <div class="experience-item">
+          <div class="role-header">
+            <h3>Frontend Developer</h3>
+            <span class="timeframe">Jan 2023 — Present</span>
+          </div>
+          <div class="company">Tech Solutions Inc. • Remote</div>
+          <ul class="bullets">
+            <li>Built and maintained responsive user interfaces using React, Tailwind CSS, and TypeScript.</li>
+            <li>Improved page load performance by 32% through code-splitting and image optimization.</li>
+            <li>Collaborated with designers and backend engineers to ship new product features on a two-week sprint cadence.</li>
+          </ul>
+        </div>
+
+        <div class="experience-item">
+          <div class="role-header">
+            <h3>Web Developer</h3>
+            <span class="timeframe">Jun 2020 — Dec 2022</span>
+          </div>
+          <div class="company">Creative Agency LLC • City, State</div>
+          <ul class="bullets">
+            <li>Created modern marketing websites and landing pages with HTML, CSS, and JavaScript.</li>
+            <li>Designed reusable style systems and component libraries to accelerate development.</li>
+            <li>Ensured WCAG accessibility compliance and cross-browser compatibility for all deliverables.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section education">
+        <h2>Education</h2>
+
+        <div class="education-item">
+          <div class="role-header">
+            <h3>Bachelor of Science in Computer Science</h3>
+            <span class="timeframe">2016 — 2020</span>
+          </div>
+          <div class="institution">State University • City, State</div>
+          <p>Graduated with honors, focus on software development, algorithms, and web engineering.</p>
+        </div>
+      </section>
+
+      <section class="section projects">
+        <h2>Projects</h2>
+
+        <div class="project-item">
+          <div class="role-header">
+            <h3>Portfolio Website</h3>
+            <span class="timeframe">2024</span>
+          </div>
+          <div class="project-meta">Personal project • HTML, CSS, JavaScript</div>
+          <p>Designed and developed a responsive portfolio to showcase projects, blog posts, and open-source contributions.</p>
+        </div>
+
+        <div class="project-item">
+          <div class="role-header">
+            <h3>Task Management App</h3>
+            <span class="timeframe">2023</span>
+          </div>
+          <div class="project-meta">Team project • React, Firebase</div>
+          <p>Implemented a collaborative task planner with authentication, real-time updates, and mobile-first design.</p>
+        </div>
+      </section>
+    </div>
+  </div>
+</body>
+</html>
