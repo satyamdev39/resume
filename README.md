@@ -35,4 +35,4 @@ A modern and responsive resume template designed to help users create profession
 
 ## License
 
-This project is open source and available under the MIT License.
+This project https://roadmap.sh/projects/single-page-cv
